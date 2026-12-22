@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quirk Yard Games</title>
+<meta name="description" content="Quirk Yard Games: three quick, colourful games for ages 13 and up. Stack blocks, hunt words and build anagrams. Coming soon to Android.">
+<meta name="theme-color" content="#FF9E3B">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="wordmark" href="#top">Quirk Yard Games</a>
+  <nav><a href="#games">Games</a><a href="#faq">Questions</a></nav>
+</header>
+
+<main id="top">
+  <section class="chapter c-volt hero" data-ink="dark">
+    <h1 class="rise">Quirk Yard<br>Games</h1>
+    <div class="hero-text"><p class="lede rise" style="--i:1">Stack blocks, hunt words, build anagrams. Three quick games for ages 13 and up, coming soon to Android.</p>
+    <div class="actions rise" style="--i:2">
+      <a class="btn" href="#stack">Try Stair Stack</a>
+      <a class="link" href="#faq">Questions?</a>
+    </div>
+    </div>
+    <div class="steps rise" style="--i:3" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+
+  <section class="chapter c-sky game" id="stack" data-ink="dark">
+    <div class="copy">
+      <h2 class="rise">Stair Stack</h2>
+      <p class="rise" style="--i:1">Tap to drop the sliding block and stack it straight. Anything that hangs over gets sliced off, so your tower gets narrower. Land three perfect drops in a row to win some width back.</p>
+      <p class="rise" style="--i:2">The blocks speed up as you climb. How high can you go?</p>
+      <span class="tag rise" style="--i:3">Go on, tap the tower</span>
+    </div>
+    <div class="pic rise" style="--i:2">
+      <div data-ui id="game">
+        <div class="ui-top"><span>Stair Stack</span><span>Height <output id="score">1</output></span></div>
+        <div class="stack-area" id="area" role="button" tabindex="0" aria-label="Tap or press space to drop the block">
+          <div class="tower" id="tower">
+            <div class="blk" style="left:60px;width:200px;bottom:0;background:#FF9E3B"></div>
+          </div>
+        </div>
+        <p class="ui-hint" id="hint">Tap to drop the block</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter c-pink game flip" id="words" data-ink="dark">
+    <div class="copy">
+      <h2 class="rise">Word Search</h2>
+      <p class="rise" style="--i:1">Drag your finger across the grid to find the hidden words. Every level is a new themed puzzle, and the grids grow from 6x6 up to 12x12 as you go.</p>
+      <p class="rise" style="--i:2">Words start out reading forwards and later hide backwards and on diagonals. Stuck? Use a hint.</p>
+    </div>
+    <div class="pic rise" style="--i:2">
+      <div data-ui>
+        <div class="ui-top"><span>Level 1</span><span>2 of 4 found</span></div>
+        <div class="ws-grid" role="img" aria-label="A seven by seven word search grid with SLICE and STACK found">
+          <span class="f1">S</span>
+          <span class="f1">L</span>
+          <span class="f1">I</span>
+          <span class="f1">C</span>
+          <span class="f1">E</span>
+          <span>K</span>
+          <span>P</span>
+          <span class="f2">T</span>
+          <span>O</span>
+          <span>A</span>
+          <span>R</span>
+          <span>M</span>
+          <span>Z</span>
+          <span>J</span>
+          <span class="f2">A</span>
+          <span>W</span>
+          <span>N</span>
+          <span>D</span>
+          <span>V</span>
+          <span>Q</span>
+          <span>B</span>
+          <span class="f2">C</span>
+          <span>E</span>
+          <span>H</span>
+          <span>R</span>
+          <span>U</span>
+          <span>F</span>
+          <span>X</span>
+          <span class="f2">K</span>
+          <span>R</span>
+          <span>G</span>
+          <span>T</span>
+          <span>Y</span>
+          <span>L</span>
+          <span>W</span>
+          <span>M</span>
+          <span>S</span>
+          <span>N</span>
+          <span>D</span>
+          <span>R</span>
+          <span>O</span>
+          <span>P</span>
+          <span>T</span>
+          <span>O</span>
+          <span>W</span>
+          <span>E</span>
+          <span>R</span>
+          <span>B</span>
+          <span>H</span>
+        </div>
+        <div class="ws-words"><b class="done">SLICE</b><b class="done">STACK</b><b>TOWER</b><b>DROP</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter c-sun game" id="anagram" data-ink="dark">
+    <div class="copy">
+      <h2 class="rise">Anagram</h2>
+      <p class="rise" style="--i:1">Build as many words as you can from a rack of letters before the clock runs out. Longer words score more, and using every letter earns a big bonus.</p>
+      <p class="rise" style="--i:2">Play today's daily puzzle, the same letters for everyone, and keep your streak going. Or practise with endless rounds.</p>
+    </div>
+    <div class="pic rise" style="--i:2">
+      <div data-ui>
+        <div class="ui-top"><span>Daily puzzle</span><span>5 words</span></div>
+        <div class="rack" role="img" aria-label="Letters S T A C K E D"><span>S</span><span>T</span><span>A</span><span>C</span><span>K</span><span>E</span><span>D</span></div>
+        <div class="found"><b>TACK</b><b>ACED</b><b>DESK</b><b>TASK</b><b class="big">STACKED</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter c-paper faq" id="faq" data-ink="dark">
+    <h2 class="rise">Questions</h2>
+    <div class="list">
+      <details class="rise"><summary>Is it free?</summary><p>Yes. The games are free to play and paid for by ads.</p></details>
+      <details class="rise" style="--i:1"><summary>Who is it for?</summary><p>Players aged 13 and over. If you are under 13 the app will not let you in, and it keeps nothing about you.</p></details>
+      <details class="rise" style="--i:2"><summary>What ads will I see?</summary><p>A small banner at the bottom of the screen, and a short ad between rounds, never in the middle of one. Ads are not personalised.</p></details>
+      <details class="rise" style="--i:3"><summary>Does it work offline?</summary><p>Yes. Your scores and progress stay on your device. Ads need a connection.</p></details>
+      <details class="rise" style="--i:4"><summary>When can I get it?</summary><p>Soon, on Google Play for Android. An iPhone version may come later.</p></details>
+      <details class="rise" style="--i:5"><summary>How do I get in touch?</summary><p>Email <a href="mailto:quirkyardstudio@gmail.com">quirkyardstudio@gmail.com</a> or find us on Instagram at @quirkyardstudio.</p></details>
+    </div>
+  </section>
+
+  <section class="chapter c-blue cta on-blue" id="get" data-ink="light">
+    <h2 class="rise">Ready to level up?</h2>
+    <p class="lede rise" style="--i:1">Quirk Yard Games is coming soon to Google Play. Follow along and we will tell you when it lands.</p>
+    <div class="actions rise" style="--i:2">
+      <a class="btn light" href="https://www.instagram.com/quirkyardstudio/">Follow on Instagram</a>
+      <a class="link" href="mailto:quirkyardstudio@gmail.com">quirkyardstudio@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer class="chapter c-ink on-ink" data-ink="light">
+  <div>
+    <div class="name" aria-hidden="true">Quirk Yard</div>
+    <div class="row">
+      <span>&copy; 2026 Quirk Yard Studio. Made by Gaurav Tyagi.</span>
+      <span class="links"><a href="mailto:quirkyardstudio@gmail.com">Email</a><a href="https://www.instagram.com/quirkyardstudio/">Instagram</a><a href="#top">Back to top</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
